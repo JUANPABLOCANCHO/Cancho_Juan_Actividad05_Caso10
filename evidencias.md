@@ -56,3 +56,6 @@ Cada pedido tiene una o más líneas y cada línea puede tener varias reservas h
 Se usó IA como apoyo para organizar el código y las pruebas. En el primer intento de P04 se ingresó el 07/12 en vez del 17/12 y el sistema aceptó una entrega anterior a la reserva. Se agregó una comprobación en `ServicioCaso::entregar` para rechazar fechas anteriores a la confirmación (vencimiento menos 24 horas). Se restauró el escenario de práctica y se repitió P04 correctamente. Después se probó W-21 con una fecha anterior a la reserva: devolvió HTTP 409, mantuvo Listo y el stock visible no cambió.
 
 [Error inicial](evidencias/20-incidencia-fecha-inicial.png) · [Restauración](evidencias/21-restauracion-escenario.png) · [Rechazo tras la corrección](evidencias/18-validacion-cronologica.png).
+## Repositorio
+
+Commit de referencia: 88875c2
