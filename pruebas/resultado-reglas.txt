@@ -1,0 +1,10 @@
+OK disponibilidad
+OK ejemplo PDF
+OK 24 horas
+OK un minuto antes
+OK vencimiento exacto
+OK consolidar códigos
+OK rechaza HER-01,0
+OK rechaza LIC-01,-1
+OK rechaza LIC-01,1.5
+OK reloj fijo

@@ -1,0 +1,1 @@
+{"name":"cancho/retiro-caso10","description":"Actividad 05 - Taller de Programacion Web","type":"project","require":{"php":">=8.1","ext-pdo":"*","ext-pdo_mysql":"*","ext-mysqli":"*"},"autoload":{"classmap":["src/"]}}

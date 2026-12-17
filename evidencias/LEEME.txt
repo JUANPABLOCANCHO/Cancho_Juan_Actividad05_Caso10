@@ -1,0 +1,1 @@
+Capturas reales de XAMPP y CMD, y CSV filtrado. Ver evidencias.md para la relación con las pruebas y las limitaciones.
